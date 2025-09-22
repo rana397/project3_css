@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap'); 
+
+body{
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+}
+header p{
+    text-align: center;
+    color: #e83326 ;
+    font-weight: bold;
+}
+.hero{
+    background: url(1-1559992.webp) no-repeat center center/cover;
+     margin: 0;
+     padding: 30vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+    text-align: center;
+    
+}
+.hero h1{
+     color: white;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: inline-block;
+    line-height: 1.4;
+    text-align: center;
+}
+.logo{
+    background-color: #252525;
+    padding: 5px;
+}
+ nav ul {
+   
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+nav ul li a{
+     text-align: center;
+     color: white;
+     font-weight: bold;
+     text-decoration: none;
+}
+nav ul li a:hover{
+    color: #e83326;
+}
+
+
+.programs{
+    background-color: rgb(10, 10, 10);
+    padding: 100px;
+    text-align: center;
+    color: white;
+    margin: 0;
+}
+.programs h2{
+         color: #e83326;
+         margin-bottom: 20px;
+}
+.programs-items{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.programs-details{
+    flex: 1 1 250px;
+    max-width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.9);
+    background: #262727;
+    padding: 10px;
+    margin-bottom: 70px;
+    color: white;
+    text-align: center;
+}
+.programs-items h3{
+    color: #e83326;
+    margin-bottom: 10px;
+}
+
+
+footer{
+    background: #131212;
+    text-align: center;
+    color: white;
+    padding: 5px;
+    margin: 0;
+}
